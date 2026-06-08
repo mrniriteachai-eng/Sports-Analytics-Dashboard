@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Analytics Performance Predictor Engine</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { background-color: #030712; color: #f3f4f6; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    </style>
+</head>
+<body>
+
+    <div id="root"></div>
+
+    <script type="text/babel">
+
+        function App() {
+            // Simulated Active Multi-Player Sports Season Cohorts Analytical Data Array Logs
+            // Yasma hami le Step 1 ko simulation standard configuration tracking criteria values inject gareka chham.
+            const playersData = [
+                { uid: "Player-101", games: 24, points: 685, volume: 410, rate: 167.1, tier: "Elite Tier (MVP) 🌟" },
+                { uid: "Player-102", games: 18, points: 340, volume: 290, rate: 117.2, tier: "Standard Form Player 📊" },
+                { uid: "Player-103", games: 31, points: 812, volume: 480, rate: 169.2, tier: "Elite Tier (MVP) 🌟" },
+                { uid: "Player-104", games: 15, points: 210, volume: 195, rate: 107.7, tier: "Standard Form Player 📊" },
+                { uid: "Player-105", games: 28, points: 740, volume: 510, rate: 145.1, tier: "Elite Tier (MVP) 🌟" }
+            ];
+
+            // React State management control hook hook tracker variable selection elements
+            const [selectedPlayer, setSelectedPlayer] = React.useState(playersData[0]);
+
+            // React useEffect core lifecycle hooks hook assembly configuration execution for active graphics rendering charts updates
+            React.useEffect(() => {
+                const ctx = document.getElementById('playerPerformanceChart').getContext('2d');
+                
+                // Active clear instructions check code reference update memory safety cleaning optimization pointers variables
+                if (window.mySportsChart) { window.mySportsChart.destroy(); }
+
+                // Dynamic generation line/bar parameters tracking data comparison interface configurations look structure mapping
+                window.mySportsChart = new Chart(ctx, {
+                    type: 'bar',
+                    data: {
+                        labels: ['Games Played', 'Total Points', 'Intensity Volume (Minutes/Balls)', 'Calculated Strike Rate'],
+                        datasets: [{
+                            label: `Metric Profile Vectors Analytics for (${selectedPlayer.uid})`,
+                            data: [selectedPlayer.games, selectedPlayer.points, selectedPlayer.volume, selectedPlayer.rate],
+                            backgroundColor: [
+                                'rgba(59, 130, 246, 0.2)',  // Blue
+                                'rgba(168, 85, 247, 0.2)', // Purple
+                                'rgba(34, 197, 94, 0.2)',  // Green
+                                'rgba(236, 72, 153, 0.2)'  // Pink
+                            ],
+                            borderColor: [
+                                '#3b82f6', '#a855f7', '#22c55e', '#ec4899'
+                            ],
+                            borderWidth: 2,
+                            borderRadius: 8
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { labels: { color: '#94a3b8', font: { weight: 'bold' } } } },
+                        scales: {
+                            y: { grid: { color: '#1e293b' }, ticks: { color: '#64748b' } },
+                            x: { grid: { color: '#1e293b' }, ticks: { color: '#64748b' } }
+                        }
+                    }
+                });
+            }, [selectedPlayer]); // Rerun calculations every time user mouse triggers event selection item element lists change
+
+            return (
+                <div className="min-h-screen p-6 md:p-12 max-w-7xl mx-auto space-y-8">
+                    
+                    {/* ============================================================================ */}
+                    {/* PORTFOLIO CREDENTIAL IDENTITY BANNER LAYER FOR NIRMAL SAUD */}
+                    {/* ============================================================================ */}
+                    <div className="relative bg-slate-950 p-8 rounded-2xl border border-emerald-500/30 shadow-[0_8px_30px_rgba(34,197,94,0.2)] text-center overflow-hidden">
+                        <div className="absolute top-0 left-0 w-full h-[5px] bg-gradient-to-r from-emerald-500 via-purple-500 to-blue-500"></div>
+                        <div className="mb-4">
+                            <span className="bg-gradient-to-r from-emerald-600 to-teal-600 text-white px-5 py-1.5 rounded-full text-xs font-bold tracking-widest uppercase shadow-md">
+                                🏆 SPORTS MULTI-COMPUTATIONAL DIAGNOSTICS MATRIX
+                            </span>
+                        </div>
+                        <h1 className="text-white text-4xl font-extrabold tracking-tight">
+                            📊 Sports Analytics Performance & Strike-Rate <span className="bg-gradient-to-r from-emerald-400 to-indigo-400 bg-clip-text text-transparent">Ingestion Engine</span>
+                        </h1>
+                        <p className="text-slate-400 text-base mt-2 max-w-3xl mx-auto font-light">
+                            Advanced mathematical metrics calculations modeling statistical velocity and player evaluation tiers across high-intensity seasons.
+                        </p>
+                        <hr className="border-slate-800 my-5 w-4/5 mx-auto" />
+                        <div className="flex flex-wrap justify-center items-center gap-4">
+                            <div className="bg-white/5 border border-white/10 px-4 py-2 rounded-xl flex items-center">
+                                <span className="text-slate-400 text-sm">🛸 Lead Data Scientist:</span>
+                                <strong className="text-emerald-400 text-base font-bold ml-2">NIRMAL SAUD (AI ENGINEER)</strong>
+                            </div>
+                            <a href="https://youtube.com/@mrniriteach?si=bxU0XJBogi5gOu2a" target="_blank" rel="noopener noreferrer" className="transition transform hover:scale-105">
+                                <div className="bg-purple-500/10 border border-purple-500/30 px-4 py-2 rounded-xl text-purple-400 text-sm font-bold flex items-center gap-2">
+                                    🛰️ mrniriteach YouTube Channel 🌐
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    {/* ============================================================================ */}
+                    {/* CORE APP LAYOUT CONFIGURATION INTERFACE */}
+                    {/* ============================================================================ */}
+                    <div className="grid grid-cols-1 lg:grid-cols-3
